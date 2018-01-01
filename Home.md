@@ -2,7 +2,7 @@ Welcome to the NoTrack wiki!
 
 ## About
 
-Can be used with Debian based Linux systems
+To be used with Debian based Linux systems                         
 Sets an HTTP, HTTPS, and sock proxy for the terminal             
 Changes all of the proxies after the user set wait time is finished               
 Before connecting to a proxy NoTrack first checks if the proxy is open            
