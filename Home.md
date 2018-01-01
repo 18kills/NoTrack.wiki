@@ -2,7 +2,9 @@ Welcome to the NoTrack wiki!
 
 ## About
 
-Sets an http, https, and sock proxy for the terminal
-Changes all of the proxies after an amount of time that the user sets
-Before it connects to a proxy it first checks if it is up by scanning the ip address and the port
-If the proxy is not up then it tries the next proxy
+Sets an HTTP, HTTPS, and sock proxy for the terminal             
+Changes all of the proxies after the user set wait time is finished               
+Before connecting to a proxy NoTrack first checks if the proxy       
+To check if the proxy is up NoTrack checks to see if the connecting port is open             
+If the proxy is not open NoTrack does not add the proxy to the in program list          
+NoTrack then only uses the proxies that's connecting port was open         
